@@ -1,0 +1,7 @@
+# Tailscale domain rules
+# DERP hostname pattern source: https://login.tailscale.com/derpmap/default
+# Mihomo rule-provider behavior: classical
+payload:
+  - 'DOMAIN-SUFFIX,tailscale.com'
+  - 'DOMAIN-SUFFIX,ts.net'
+  - 'DOMAIN-REGEX,^derp[0-9]+[a-z]\.tailscale\.com$'

@@ -1,0 +1,5 @@
+# Tailscale domain rules
+# DERP hostname pattern source: https://login.tailscale.com/derpmap/default
+host-suffix, tailscale.com, direct
+host-suffix, ts.net, direct
+host-wildcard, derp*.tailscale.com, direct
