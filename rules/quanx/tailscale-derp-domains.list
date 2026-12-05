@@ -1,5 +1,0 @@
-# Compatibility URL for existing clients. Use tailscale-domains.list for new configurations.
-# Source: https://login.tailscale.com/derpmap/default
-host-suffix, tailscale.com, direct
-host-suffix, ts.net, direct
-host-wildcard, derp*.tailscale.com, direct
